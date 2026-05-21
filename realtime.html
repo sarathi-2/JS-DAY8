@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real-Time API Project</title>
+
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+<script>
+    alert()
+</script>
+
+ <!----> <h1>Real-Time API Project</h1>
+
+  <!-- Top Section -->
+  <div class="top-section">
+
+    <!-- Search Bar -->
+    <input type="text" id="search" placeholder="Search Products">
+
+    <!-- Category Buttons -->
+    <div class="categories">
+
+      <button onclick="filterCategory('all')">
+        All
+      </button>
+
+      <button onclick="filterCategory('electronics')">
+        Electronics
+      </button>
+
+      <button onclick="filterCategory('jewelery')">
+        Jewelery
+      </button>
+
+      <button onclick="filterCategory(`men's clothing`)">
+        Men's Clothing
+      </button>
+
+      <button onclick="filterCategory(`women's clothing`)">
+        Women's Clothing
+      </button>
+
+    </div>
+
+    <!-- Cart -->
+    <div class="cart-box">
+      Cart :
+      <span id="cartCount">0</span>
+    </div>
+
+  </div>
+
+  <!-- Message -->
+  <div id="message"></div>
+
+  <!-- Products -->
+  <div class="products" id="products"></div>
+
+  <!-- Total Price -->
+  <div class="total-box">
+    Total = $
+    <span id="total">0</span>
+</div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+
